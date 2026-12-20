@@ -1,0 +1,1 @@
+fetch('https://raw.githubusercontent.com/dinozabrDINO/yuzhny-arsenal-autotests/main/testcases/yuzhny-arsenal-testcases.json').then(r=>r.json()).then(s=>{localStorage.setItem('yuzhny-arsenal-qa-v1',JSON.stringify(s));location.reload()})
