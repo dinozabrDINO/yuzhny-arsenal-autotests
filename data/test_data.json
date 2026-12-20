@@ -1,0 +1,22 @@
+{
+  "search_queries": {
+    "positive": "AK-12",
+    "cyrillic": "привод",
+    "empty": "zzzz-no-product-2026"
+  },
+  "viewports": [
+    {"width": 1440, "height": 900},
+    {"width": 1280, "height": 900},
+    {"width": 1024, "height": 900},
+    {"width": 768, "height": 900},
+    {"width": 430, "height": 932},
+    {"width": 375, "height": 812},
+    {"width": 320, "height": 720}
+  ],
+  "services": [
+    "Настройка и тюнинг",
+    "Ремонт и диагностика",
+    "Сборка под ключ",
+    "Помощь в подборе"
+  ]
+}

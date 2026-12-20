@@ -1,0 +1,1051 @@
+{
+  "source": "testcases/yuzhny-arsenal-testcases.json",
+  "marker": "@pytest.mark.case(\"YA-001\")",
+  "report": "reports/report.json",
+  "implemented": {
+    "YA-001": "tests/test_smoke.py::test_home_page_opens"
+  },
+  "count": 130,
+  "cases": [
+    {
+      "case_id": "YA-001",
+      "suite": "Главная",
+      "title": "Главная страница открывается",
+      "priority": "High",
+      "planned_test_file": "tests/test_home.py",
+      "status": "implemented"
+    },
+    {
+      "case_id": "YA-002",
+      "suite": "Главная",
+      "title": "Hero: кнопка «В каталог» ведёт в каталог",
+      "priority": "High",
+      "planned_test_file": "tests/test_home.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-003",
+      "suite": "Главная",
+      "title": "Блок «Категории»: «Смотреть весь каталог» ведёт в каталог",
+      "priority": "High",
+      "planned_test_file": "tests/test_home.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-004",
+      "suite": "Главная",
+      "title": "Карточки категорий ведут на страницы категорий",
+      "priority": "High",
+      "planned_test_file": "tests/test_home.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-005",
+      "suite": "Главная",
+      "title": "Промо-блоки и ссылки на разделы работают",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_home.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-006",
+      "suite": "Главная",
+      "title": "Главная: изображения и внутренние ссылки не битые",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_home.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-007",
+      "suite": "Хедер и футер",
+      "title": "Хедер: город, телефон, логотип, поиск, профиль, корзина",
+      "priority": "High",
+      "planned_test_file": "tests/test_header_footer.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-008",
+      "suite": "Хедер и футер",
+      "title": "Ссылки основного меню в хедере работают",
+      "priority": "High",
+      "planned_test_file": "tests/test_header_footer.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-009",
+      "suite": "Хедер и футер",
+      "title": "Город в хедере: выпадающий список/выбор",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_header_footer.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-010",
+      "suite": "Хедер и футер",
+      "title": "Поиск в хедере принимает запрос",
+      "priority": "High",
+      "planned_test_file": "tests/test_header_footer.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-011",
+      "suite": "Хедер и футер",
+      "title": "Иконки профиля и корзины открывают нужные разделы",
+      "priority": "High",
+      "planned_test_file": "tests/test_header_footer.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-012",
+      "suite": "Хедер и футер",
+      "title": "Мобильный бургер открывает и закрывает меню",
+      "priority": "High",
+      "planned_test_file": "tests/test_header_footer.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-013",
+      "suite": "Хедер и футер",
+      "title": "Футер: колонки и все ссылки",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_header_footer.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-014",
+      "suite": "Хедер и футер",
+      "title": "Футер: «Связаться с нами», телефон, VK",
+      "priority": "High",
+      "planned_test_file": "tests/test_header_footer.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-015",
+      "suite": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "title": "Меню «Новинки»: страница и контент",
+      "priority": "High",
+      "planned_test_file": "tests/test_menu.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-016",
+      "suite": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "title": "Меню «Акции»: страница и контент",
+      "priority": "High",
+      "planned_test_file": "tests/test_menu.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-017",
+      "suite": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "title": "Меню «Услуги»: страница и контент",
+      "priority": "High",
+      "planned_test_file": "tests/test_menu.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-018",
+      "suite": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "title": "Меню «Уценка»: страница и контент",
+      "priority": "High",
+      "planned_test_file": "tests/test_menu.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-019",
+      "suite": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "title": "Меню «О нас»: страница и контент",
+      "priority": "High",
+      "planned_test_file": "tests/test_menu.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-020",
+      "suite": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "title": "Активный пункт меню и навигация",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_menu.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-021",
+      "suite": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "title": "Пустые состояния страниц меню",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_menu.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-022",
+      "suite": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "title": "Кнопки и ссылки страниц меню: полный обход",
+      "priority": "High",
+      "planned_test_file": "tests/test_menu.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-023",
+      "suite": "Категории",
+      "title": "Категория «Страйкбольное оружие» открывается с главной",
+      "priority": "High",
+      "planned_test_file": "tests/test_categories.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-024",
+      "suite": "Категории",
+      "title": "Категория «Защита» открывается с главной",
+      "priority": "High",
+      "planned_test_file": "tests/test_categories.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-025",
+      "suite": "Категории",
+      "title": "Категория «Снаряжение» открывается с главной",
+      "priority": "High",
+      "planned_test_file": "tests/test_categories.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-026",
+      "suite": "Категории",
+      "title": "Категория «Аккумуляторы и ЗУ» открывается с главной",
+      "priority": "High",
+      "planned_test_file": "tests/test_categories.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-027",
+      "suite": "Категории",
+      "title": "Страница категории: структура и карточки",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_categories.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-028",
+      "suite": "Категории",
+      "title": "Категория: пустое состояние",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_categories.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-029",
+      "suite": "Каталог",
+      "title": "Каталог: открытие, заголовок, крошки",
+      "priority": "High",
+      "planned_test_file": "tests/test_catalog.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-030",
+      "suite": "Каталог",
+      "title": "Каталог: все 19 категорий в сайдбаре и аккордеон",
+      "priority": "High",
+      "planned_test_file": "tests/test_catalog.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-031",
+      "suite": "Каталог",
+      "title": "Каталог: клик по категории/подкатегории",
+      "priority": "High",
+      "planned_test_file": "tests/test_catalog.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-032",
+      "suite": "Каталог",
+      "title": "Каталог: фильтр по цене (применить/сбросить)",
+      "priority": "High",
+      "planned_test_file": "tests/test_catalog.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-033",
+      "suite": "Каталог",
+      "title": "Каталог: фильтр «В наличии»",
+      "priority": "High",
+      "planned_test_file": "tests/test_catalog.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-034",
+      "suite": "Каталог",
+      "title": "Каталог: выпадающий список категорий",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_catalog.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-035",
+      "suite": "Каталог",
+      "title": "Каталог: сортировка по популярности/цене/новизне",
+      "priority": "High",
+      "planned_test_file": "tests/test_catalog.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-036",
+      "suite": "Каталог",
+      "title": "Каталог: «Показать ещё»/пагинация",
+      "priority": "High",
+      "planned_test_file": "tests/test_catalog.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-037",
+      "suite": "Каталог",
+      "title": "Каталог: карточка товара — состав, цена, наличие, PDP",
+      "priority": "High",
+      "planned_test_file": "tests/test_catalog.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-038",
+      "suite": "Каталог",
+      "title": "Каталог: пустое состояние и «Сбросить фильтры»",
+      "priority": "High",
+      "planned_test_file": "tests/test_catalog.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-039",
+      "suite": "PDP (карточка товара)",
+      "title": "PDP открывается по клику на карточку товара",
+      "priority": "High",
+      "planned_test_file": "tests/test_pdp.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-040",
+      "suite": "PDP (карточка товара)",
+      "title": "PDP: фото, название, цена, наличие",
+      "priority": "High",
+      "planned_test_file": "tests/test_pdp.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-041",
+      "suite": "PDP (карточка товара)",
+      "title": "PDP: добавление в корзину авторизованным",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_pdp.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-042",
+      "suite": "PDP (карточка товара)",
+      "title": "PDP: гость нажимает «В корзину» — модалка авторизации",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_pdp.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-043",
+      "suite": "PDP (карточка товара)",
+      "title": "PDP: цена не меняется после добавления в корзину",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_pdp.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-044",
+      "suite": "PDP (карточка товара)",
+      "title": "PDP: похожие товары и переходы",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_pdp.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-045",
+      "suite": "PDP (карточка товара)",
+      "title": "PDP: отсутствующий товар/недоступная кнопка",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_pdp.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-046",
+      "suite": "Корзина",
+      "title": "Корзина: пустое состояние гостя",
+      "priority": "High",
+      "planned_test_file": "tests/test_cart.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-047",
+      "suite": "Корзина",
+      "title": "Корзина: добавление и удаление товара",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_cart.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-048",
+      "suite": "Корзина",
+      "title": "Корзина: изменение количества и пересчёт суммы",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_cart.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-049",
+      "suite": "Корзина",
+      "title": "Корзина: цена не меняется после добавления",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_cart.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-050",
+      "suite": "Корзина",
+      "title": "Корзина: бейдж количества обновляется",
+      "priority": "High",
+      "planned_test_file": "tests/test_cart.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-051",
+      "suite": "Корзина",
+      "title": "Корзина: сохранение после обновления страницы",
+      "priority": "High",
+      "planned_test_file": "tests/test_cart.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-052",
+      "suite": "Корзина",
+      "title": "Корзина: сохранение после разлогина и повторного входа",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_cart.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-053",
+      "suite": "Корзина",
+      "title": "Корзина: пуста после входа, если товары не добавлялись",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_cart.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-054",
+      "suite": "Корзина",
+      "title": "Корзина: изоляция корзин пользователей A и B",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_cart.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-055",
+      "suite": "Корзина",
+      "title": "Корзина: гость не может добавить товар без авторизации",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_cart.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-056",
+      "suite": "Корзина",
+      "title": "Корзина: переходы, ссылки и оформление заказа",
+      "priority": "High",
+      "planned_test_file": "tests/test_cart.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-057",
+      "suite": "Профиль",
+      "title": "Профиль гостя",
+      "priority": "High",
+      "planned_test_file": "tests/test_profile.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-058",
+      "suite": "Профиль",
+      "title": "Профиль авторизованного пользователя",
+      "priority": "High",
+      "planned_test_file": "tests/test_profile.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-059",
+      "suite": "Профиль",
+      "title": "Профиль: заказы и адреса",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_profile.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-060",
+      "suite": "Профиль",
+      "title": "Профиль: выход из аккаунта",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_profile.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-061",
+      "suite": "Профиль",
+      "title": "Профиль: ссылки, кнопки и валидация полей",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_profile.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-062",
+      "suite": "Авторизация и VK ID",
+      "title": "Вход по логину и паролю",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_auth_vk.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-063",
+      "suite": "Авторизация и VK ID",
+      "title": "Вход: неверный пароль",
+      "priority": "High",
+      "planned_test_file": "tests/test_auth_vk.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-064",
+      "suite": "Авторизация и VK ID",
+      "title": "Вход: неверный логин",
+      "priority": "High",
+      "planned_test_file": "tests/test_auth_vk.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-065",
+      "suite": "Авторизация и VK ID",
+      "title": "Вход: пустые поля и валидация",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_auth_vk.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-066",
+      "suite": "Авторизация и VK ID",
+      "title": "Вход через VK ID: успешный вход с первой модалкой «подтвердите, что вы не робот»",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_auth_vk.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-067",
+      "suite": "Авторизация и VK ID",
+      "title": "Вход через VK ID: успешный вход с повторной модалкой после кода/пароля",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_auth_vk.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-068",
+      "suite": "Авторизация и VK ID",
+      "title": "Вход через VK ID: чек-бокс капчи не отмечен",
+      "priority": "High",
+      "planned_test_file": "tests/test_auth_vk.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-069",
+      "suite": "Авторизация и VK ID",
+      "title": "Вход через VK ID: не пройдена повторная модалка",
+      "priority": "High",
+      "planned_test_file": "tests/test_auth_vk.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-070",
+      "suite": "Авторизация и VK ID",
+      "title": "Выход из аккаунта",
+      "priority": "High",
+      "planned_test_file": "tests/test_auth_vk.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-071",
+      "suite": "Авторизация и VK ID",
+      "title": "Сессия сохраняется после обновления страницы",
+      "priority": "High",
+      "planned_test_file": "tests/test_auth_vk.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-072",
+      "suite": "Авторизация и VK ID",
+      "title": "Корзина пуста после VK-входа, если товары не добавлялись",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_auth_vk.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-073",
+      "suite": "Авторизация и VK ID",
+      "title": "Корзина сохраняется после повторного входа через VK",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_auth_vk.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-074",
+      "suite": "Модалка авторизации",
+      "title": "Гость: добавление товара открывает модалку авторизации",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_auth_modal.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-075",
+      "suite": "Модалка авторизации",
+      "title": "Вкладки «Вход» и «Регистрация» переключаются",
+      "priority": "High",
+      "planned_test_file": "tests/test_auth_modal.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-076",
+      "suite": "Модалка авторизации",
+      "title": "Поля входа и иконка показа пароля",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_auth_modal.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-077",
+      "suite": "Модалка авторизации",
+      "title": "«Запомнить меня» и «Забыли пароль?»",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_auth_modal.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-078",
+      "suite": "Модалка авторизации",
+      "title": "Кнопка «Войти через VK ID»",
+      "priority": "High",
+      "planned_test_file": "tests/test_auth_modal.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-079",
+      "suite": "Модалка авторизации",
+      "title": "В модалке нет отдельной ссылки регистрации под VK ID",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_auth_modal.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-080",
+      "suite": "Модалка авторизации",
+      "title": "Закрытие модалки крестиком, оверлеем и ESC",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_auth_modal.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-081",
+      "suite": "Модалка авторизации",
+      "title": "После входа возврат к действию (корзина/PDP)",
+      "priority": "High",
+      "planned_test_file": "tests/test_auth_modal.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-082",
+      "suite": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "title": "Страница «Услуги» открывается",
+      "priority": "High",
+      "planned_test_file": "tests/test_services_forms.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-083",
+      "suite": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "title": "Гость: «Записаться на услугу» открывает модалку авторизации",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_services_forms.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-084",
+      "suite": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "title": "Авторизованный: «Записаться на услугу» открывает форму",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_services_forms.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-085",
+      "suite": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "title": "После входа из записи возврат к форме записи",
+      "priority": "High",
+      "planned_test_file": "tests/test_services_forms.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-086",
+      "suite": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "title": "Форма записи: выпадающий список услуг",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_services_forms.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-087",
+      "suite": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "title": "Форма записи: валидация обязательных полей",
+      "priority": "High",
+      "planned_test_file": "tests/test_services_forms.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-088",
+      "suite": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "title": "Форма записи: успешная отправка",
+      "priority": "High",
+      "planned_test_file": "tests/test_services_forms.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-089",
+      "suite": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "title": "«Связаться с нами» из «О нас» открывает форму",
+      "priority": "High",
+      "planned_test_file": "tests/test_services_forms.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-090",
+      "suite": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "title": "«Связаться с нами» из футера открывает форму",
+      "priority": "High",
+      "planned_test_file": "tests/test_services_forms.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-091",
+      "suite": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "title": "Форма обратной связи: валидация и успешная отправка",
+      "priority": "High",
+      "planned_test_file": "tests/test_services_forms.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-092",
+      "suite": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "title": "Контактные данные в форме кликабельны",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_services_forms.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-093",
+      "suite": "Акции и Уценка",
+      "title": "Страница «Акции» открывается",
+      "priority": "High",
+      "planned_test_file": "tests/test_promo_sale.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-094",
+      "suite": "Акции и Уценка",
+      "title": "Страница «Уценка» открывается",
+      "priority": "High",
+      "planned_test_file": "tests/test_promo_sale.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-095",
+      "suite": "Акции и Уценка",
+      "title": "Страница «Специальные предложения» открывается",
+      "priority": "High",
+      "planned_test_file": "tests/test_promo_sale.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-096",
+      "suite": "Акции и Уценка",
+      "title": "Кнопка «Смотреть предложения» ведёт на подборку",
+      "priority": "High",
+      "planned_test_file": "tests/test_promo_sale.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-097",
+      "suite": "Акции и Уценка",
+      "title": "Подборка: фильтры, сортировка, пустое состояние",
+      "priority": "High",
+      "planned_test_file": "tests/test_promo_sale.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-098",
+      "suite": "Акции и Уценка",
+      "title": "Подборка: карточка ведёт на PDP",
+      "priority": "High",
+      "planned_test_file": "tests/test_promo_sale.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-099",
+      "suite": "Поиск",
+      "title": "Поиск: поле доступно и принимает запрос",
+      "priority": "High",
+      "planned_test_file": "tests/test_search.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-100",
+      "suite": "Поиск",
+      "title": "Поиск: положительный результат",
+      "priority": "High",
+      "planned_test_file": "tests/test_search.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-101",
+      "suite": "Поиск",
+      "title": "Поиск: пустой результат",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_search.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-102",
+      "suite": "Поиск",
+      "title": "Поиск: кириллица и регистр",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_search.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-103",
+      "suite": "Поиск",
+      "title": "Поиск: переход к товару из результатов",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_search.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-104",
+      "suite": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "title": "Адаптивность 1440×900",
+      "priority": "High",
+      "planned_test_file": "tests/test_responsive.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-105",
+      "suite": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "title": "Адаптивность 1280×900",
+      "priority": "High",
+      "planned_test_file": "tests/test_responsive.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-106",
+      "suite": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "title": "Адаптивность 1024×900",
+      "priority": "High",
+      "planned_test_file": "tests/test_responsive.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-107",
+      "suite": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "title": "Адаптивность 768×900",
+      "priority": "High",
+      "planned_test_file": "tests/test_responsive.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-108",
+      "suite": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "title": "Адаптивность 430×932",
+      "priority": "High",
+      "planned_test_file": "tests/test_responsive.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-109",
+      "suite": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "title": "Адаптивность 375×812",
+      "priority": "High",
+      "planned_test_file": "tests/test_responsive.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-110",
+      "suite": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "title": "Адаптивность 320×720",
+      "priority": "High",
+      "planned_test_file": "tests/test_responsive.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-111",
+      "suite": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "title": "Мобильные шторки «Категории»/«Фильтры» и touch-зоны",
+      "priority": "High",
+      "planned_test_file": "tests/test_responsive.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-112",
+      "suite": "Сетевые запросы (get_cart/user без бесконечных циклов)",
+      "title": "get_cart не уходит в бесконечный цикл при открытии каталога",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_network.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-113",
+      "suite": "Сетевые запросы (get_cart/user без бесконечных циклов)",
+      "title": "get_user не уходит в бесконечный цикл",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_network.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-114",
+      "suite": "Сетевые запросы (get_cart/user без бесконечных циклов)",
+      "title": "Обновление страницы не создаёт лавину запросов",
+      "priority": "High",
+      "planned_test_file": "tests/test_network.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-115",
+      "suite": "Сетевые запросы (get_cart/user без бесконечных циклов)",
+      "title": "Статусы 200/304 не провоцируют циклы",
+      "priority": "High",
+      "planned_test_file": "tests/test_network.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-116",
+      "suite": "Сетевые запросы (get_cart/user без бесконечных циклов)",
+      "title": "Disable cache: проверка сетевых запросов",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_network.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-117",
+      "suite": "Сетевые запросы (get_cart/user без бесконечных циклов)",
+      "title": "Idle: нет периодических запросов",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_network.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-118",
+      "suite": "Выравнивание карточек товаров",
+      "title": "Карточки: Главная/Новинки",
+      "priority": "High",
+      "planned_test_file": "tests/test_card_alignment.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-119",
+      "suite": "Выравнивание карточек товаров",
+      "title": "Карточки: Уценка/Акции",
+      "priority": "High",
+      "planned_test_file": "tests/test_card_alignment.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-120",
+      "suite": "Выравнивание карточек товаров",
+      "title": "Карточки: Каталог",
+      "priority": "High",
+      "planned_test_file": "tests/test_card_alignment.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-121",
+      "suite": "Выравнивание карточек товаров",
+      "title": "Карточки: Категории",
+      "priority": "High",
+      "planned_test_file": "tests/test_card_alignment.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-122",
+      "suite": "Выравнивание карточек товаров",
+      "title": "Карточки: PDP/Похожие",
+      "priority": "High",
+      "planned_test_file": "tests/test_card_alignment.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-123",
+      "suite": "Выравнивание карточек товаров",
+      "title": "Карточки: Мобильные",
+      "priority": "High",
+      "planned_test_file": "tests/test_card_alignment.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-124",
+      "suite": "Выравнивание карточек товаров",
+      "title": "Карточки: одинаковые отступы, радиусы и gap",
+      "priority": "Medium",
+      "planned_test_file": "tests/test_card_alignment.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-125",
+      "suite": "Доступ без авторизации и ограничения для гостя",
+      "title": "Гость может просматривать сайт",
+      "priority": "High",
+      "planned_test_file": "tests/test_guest.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-126",
+      "suite": "Доступ без авторизации и ограничения для гостя",
+      "title": "Гость: «В корзину» открывает модалку авторизации",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_guest.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-127",
+      "suite": "Доступ без авторизации и ограничения для гостя",
+      "title": "Гость: оформление заказа требует входа",
+      "priority": "High",
+      "planned_test_file": "tests/test_guest.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-128",
+      "suite": "Доступ без авторизации и ограничения для гостя",
+      "title": "Гость: защищённые разделы профиля недоступны",
+      "priority": "High",
+      "planned_test_file": "tests/test_guest.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-129",
+      "suite": "Доступ без авторизации и ограничения для гостя",
+      "title": "Гость: запись на услугу требует входа",
+      "priority": "High",
+      "planned_test_file": "tests/test_guest.py",
+      "status": "planned"
+    },
+    {
+      "case_id": "YA-130",
+      "suite": "Доступ без авторизации и ограничения для гостя",
+      "title": "Неуспешная авторизация не должна показывать корзину как у авторизованного",
+      "priority": "Critical",
+      "planned_test_file": "tests/test_guest.py",
+      "status": "planned"
+    }
+  ]
+}

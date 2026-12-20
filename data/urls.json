@@ -1,0 +1,6 @@
+{
+  "home": "/",
+  "catalog": "/catalog",
+  "cart": "/cart",
+  "profile": "/profile"
+}
