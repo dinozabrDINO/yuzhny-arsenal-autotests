@@ -1,0 +1,1472 @@
+{
+  "generatedAt": "2026-12-20T12:45:00.000Z",
+  "suite": "Южный арсенал",
+  "sectionCount": 17,
+  "caseCount": 46,
+  "legacyCaseCount": 130,
+  "sections": [
+    {
+      "id": "section_home",
+      "name": "Главная",
+      "caseIds": [
+        "YA-001",
+        "YA-006"
+      ]
+    },
+    {
+      "id": "section_header_footer",
+      "name": "Хедер и футер",
+      "caseIds": [
+        "YA-007",
+        "YA-011",
+        "YA-013"
+      ]
+    },
+    {
+      "id": "section_menu",
+      "name": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "caseIds": [
+        "YA-015",
+        "YA-018",
+        "YA-020"
+      ]
+    },
+    {
+      "id": "section_categories",
+      "name": "Категории",
+      "caseIds": [
+        "YA-023",
+        "YA-027"
+      ]
+    },
+    {
+      "id": "section_catalog",
+      "name": "Каталог",
+      "caseIds": [
+        "YA-029",
+        "YA-032",
+        "YA-035"
+      ]
+    },
+    {
+      "id": "section_pdp",
+      "name": "PDP (карточка товара)",
+      "caseIds": [
+        "YA-039",
+        "YA-041"
+      ]
+    },
+    {
+      "id": "section_cart",
+      "name": "Корзина",
+      "caseIds": [
+        "YA-046",
+        "YA-047",
+        "YA-052",
+        "YA-056"
+      ]
+    },
+    {
+      "id": "section_profile",
+      "name": "Профиль",
+      "caseIds": [
+        "YA-057",
+        "YA-058"
+      ]
+    },
+    {
+      "id": "section_auth",
+      "name": "Авторизация и VK ID",
+      "caseIds": [
+        "YA-062",
+        "YA-063",
+        "YA-066",
+        "YA-068",
+        "YA-070",
+        "YA-072"
+      ]
+    },
+    {
+      "id": "section_auth_modal",
+      "name": "Модалка авторизации",
+      "caseIds": [
+        "YA-074",
+        "YA-079",
+        "YA-081"
+      ]
+    },
+    {
+      "id": "section_services_forms",
+      "name": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "caseIds": [
+        "YA-082",
+        "YA-084",
+        "YA-089",
+        "YA-090"
+      ]
+    },
+    {
+      "id": "section_promo_sale",
+      "name": "Акции и Уценка",
+      "caseIds": [
+        "YA-093",
+        "YA-097"
+      ]
+    },
+    {
+      "id": "section_search",
+      "name": "Поиск",
+      "caseIds": [
+        "YA-099"
+      ]
+    },
+    {
+      "id": "section_responsive",
+      "name": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "caseIds": [
+        "YA-104",
+        "YA-107",
+        "YA-109"
+      ]
+    },
+    {
+      "id": "section_network",
+      "name": "Сетевые запросы (get_cart/user без бесконечных циклов)",
+      "caseIds": [
+        "YA-112",
+        "YA-116"
+      ]
+    },
+    {
+      "id": "section_card_alignment",
+      "name": "Выравнивание карточек товаров",
+      "caseIds": [
+        "YA-118",
+        "YA-122"
+      ]
+    },
+    {
+      "id": "section_guest",
+      "name": "Доступ без авторизации и ограничения для гостя",
+      "caseIds": [
+        "YA-125",
+        "YA-130"
+      ]
+    }
+  ],
+  "legacyMapping": [
+    {
+      "oldId": "YA-001",
+      "newId": "YA-001",
+      "sectionId": "section_home",
+      "section": "Главная",
+      "newTitle": "Главная: загрузка, hero, категории и промо"
+    },
+    {
+      "oldId": "YA-002",
+      "newId": "YA-001",
+      "sectionId": "section_home",
+      "section": "Главная",
+      "newTitle": "Главная: загрузка, hero, категории и промо"
+    },
+    {
+      "oldId": "YA-003",
+      "newId": "YA-001",
+      "sectionId": "section_home",
+      "section": "Главная",
+      "newTitle": "Главная: загрузка, hero, категории и промо"
+    },
+    {
+      "oldId": "YA-004",
+      "newId": "YA-001",
+      "sectionId": "section_home",
+      "section": "Главная",
+      "newTitle": "Главная: загрузка, hero, категории и промо"
+    },
+    {
+      "oldId": "YA-005",
+      "newId": "YA-001",
+      "sectionId": "section_home",
+      "section": "Главная",
+      "newTitle": "Главная: загрузка, hero, категории и промо"
+    },
+    {
+      "oldId": "YA-006",
+      "newId": "YA-006",
+      "sectionId": "section_home",
+      "section": "Главная",
+      "newTitle": "Главная: изображения и внутренние ссылки"
+    },
+    {
+      "oldId": "YA-007",
+      "newId": "YA-007",
+      "sectionId": "section_header_footer",
+      "section": "Хедер и футер",
+      "newTitle": "Хедер: элементы, меню, город и поиск"
+    },
+    {
+      "oldId": "YA-008",
+      "newId": "YA-007",
+      "sectionId": "section_header_footer",
+      "section": "Хедер и футер",
+      "newTitle": "Хедер: элементы, меню, город и поиск"
+    },
+    {
+      "oldId": "YA-009",
+      "newId": "YA-007",
+      "sectionId": "section_header_footer",
+      "section": "Хедер и футер",
+      "newTitle": "Хедер: элементы, меню, город и поиск"
+    },
+    {
+      "oldId": "YA-010",
+      "newId": "YA-007",
+      "sectionId": "section_header_footer",
+      "section": "Хедер и футер",
+      "newTitle": "Хедер: элементы, меню, город и поиск"
+    },
+    {
+      "oldId": "YA-011",
+      "newId": "YA-011",
+      "sectionId": "section_header_footer",
+      "section": "Хедер и футер",
+      "newTitle": "Хедер: профиль, корзина и мобильное меню"
+    },
+    {
+      "oldId": "YA-012",
+      "newId": "YA-011",
+      "sectionId": "section_header_footer",
+      "section": "Хедер и футер",
+      "newTitle": "Хедер: профиль, корзина и мобильное меню"
+    },
+    {
+      "oldId": "YA-013",
+      "newId": "YA-013",
+      "sectionId": "section_header_footer",
+      "section": "Хедер и футер",
+      "newTitle": "Футер: колонки, ссылки, контакты и связь"
+    },
+    {
+      "oldId": "YA-014",
+      "newId": "YA-013",
+      "sectionId": "section_header_footer",
+      "section": "Хедер и футер",
+      "newTitle": "Футер: колонки, ссылки, контакты и связь"
+    },
+    {
+      "oldId": "YA-015",
+      "newId": "YA-015",
+      "sectionId": "section_menu",
+      "section": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "newTitle": "Меню: страницы «Новинки», «Акции», «Услуги»"
+    },
+    {
+      "oldId": "YA-016",
+      "newId": "YA-015",
+      "sectionId": "section_menu",
+      "section": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "newTitle": "Меню: страницы «Новинки», «Акции», «Услуги»"
+    },
+    {
+      "oldId": "YA-017",
+      "newId": "YA-015",
+      "sectionId": "section_menu",
+      "section": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "newTitle": "Меню: страницы «Новинки», «Акции», «Услуги»"
+    },
+    {
+      "oldId": "YA-018",
+      "newId": "YA-018",
+      "sectionId": "section_menu",
+      "section": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "newTitle": "Меню: страницы «Уценка» и «О нас»"
+    },
+    {
+      "oldId": "YA-019",
+      "newId": "YA-018",
+      "sectionId": "section_menu",
+      "section": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "newTitle": "Меню: страницы «Уценка» и «О нас»"
+    },
+    {
+      "oldId": "YA-020",
+      "newId": "YA-020",
+      "sectionId": "section_menu",
+      "section": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "newTitle": "Меню: активные пункты, пустые состояния и обход ссылок"
+    },
+    {
+      "oldId": "YA-021",
+      "newId": "YA-020",
+      "sectionId": "section_menu",
+      "section": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "newTitle": "Меню: активные пункты, пустые состояния и обход ссылок"
+    },
+    {
+      "oldId": "YA-022",
+      "newId": "YA-020",
+      "sectionId": "section_menu",
+      "section": "Меню (Новинки, Акции, Услуги, Уценка, О нас)",
+      "newTitle": "Меню: активные пункты, пустые состояния и обход ссылок"
+    },
+    {
+      "oldId": "YA-023",
+      "newId": "YA-023",
+      "sectionId": "section_categories",
+      "section": "Категории",
+      "newTitle": "Категории: переходы из главной по четырём категориям"
+    },
+    {
+      "oldId": "YA-024",
+      "newId": "YA-023",
+      "sectionId": "section_categories",
+      "section": "Категории",
+      "newTitle": "Категории: переходы из главной по четырём категориям"
+    },
+    {
+      "oldId": "YA-025",
+      "newId": "YA-023",
+      "sectionId": "section_categories",
+      "section": "Категории",
+      "newTitle": "Категории: переходы из главной по четырём категориям"
+    },
+    {
+      "oldId": "YA-026",
+      "newId": "YA-023",
+      "sectionId": "section_categories",
+      "section": "Категории",
+      "newTitle": "Категории: переходы из главной по четырём категориям"
+    },
+    {
+      "oldId": "YA-027",
+      "newId": "YA-027",
+      "sectionId": "section_categories",
+      "section": "Категории",
+      "newTitle": "Категория: структура, карточки и пустое состояние"
+    },
+    {
+      "oldId": "YA-028",
+      "newId": "YA-027",
+      "sectionId": "section_categories",
+      "section": "Категории",
+      "newTitle": "Категория: структура, карточки и пустое состояние"
+    },
+    {
+      "oldId": "YA-029",
+      "newId": "YA-029",
+      "sectionId": "section_catalog",
+      "section": "Каталог",
+      "newTitle": "Каталог: открытие, сайдбар и категории"
+    },
+    {
+      "oldId": "YA-030",
+      "newId": "YA-029",
+      "sectionId": "section_catalog",
+      "section": "Каталог",
+      "newTitle": "Каталог: открытие, сайдбар и категории"
+    },
+    {
+      "oldId": "YA-031",
+      "newId": "YA-029",
+      "sectionId": "section_catalog",
+      "section": "Каталог",
+      "newTitle": "Каталог: открытие, сайдбар и категории"
+    },
+    {
+      "oldId": "YA-032",
+      "newId": "YA-032",
+      "sectionId": "section_catalog",
+      "section": "Каталог",
+      "newTitle": "Каталог: фильтры, сортировка и пустое состояние"
+    },
+    {
+      "oldId": "YA-033",
+      "newId": "YA-032",
+      "sectionId": "section_catalog",
+      "section": "Каталог",
+      "newTitle": "Каталог: фильтры, сортировка и пустое состояние"
+    },
+    {
+      "oldId": "YA-034",
+      "newId": "YA-032",
+      "sectionId": "section_catalog",
+      "section": "Каталог",
+      "newTitle": "Каталог: фильтры, сортировка и пустое состояние"
+    },
+    {
+      "oldId": "YA-038",
+      "newId": "YA-032",
+      "sectionId": "section_catalog",
+      "section": "Каталог",
+      "newTitle": "Каталог: фильтры, сортировка и пустое состояние"
+    },
+    {
+      "oldId": "YA-035",
+      "newId": "YA-035",
+      "sectionId": "section_catalog",
+      "section": "Каталог",
+      "newTitle": "Каталог: пагинация и карточка товара"
+    },
+    {
+      "oldId": "YA-036",
+      "newId": "YA-035",
+      "sectionId": "section_catalog",
+      "section": "Каталог",
+      "newTitle": "Каталог: пагинация и карточка товара"
+    },
+    {
+      "oldId": "YA-037",
+      "newId": "YA-035",
+      "sectionId": "section_catalog",
+      "section": "Каталог",
+      "newTitle": "Каталог: пагинация и карточка товара"
+    },
+    {
+      "oldId": "YA-039",
+      "newId": "YA-039",
+      "sectionId": "section_pdp",
+      "section": "PDP (карточка товара)",
+      "newTitle": "PDP: контент, похожие товары, недоступный товар и гостевая корзина"
+    },
+    {
+      "oldId": "YA-040",
+      "newId": "YA-039",
+      "sectionId": "section_pdp",
+      "section": "PDP (карточка товара)",
+      "newTitle": "PDP: контент, похожие товары, недоступный товар и гостевая корзина"
+    },
+    {
+      "oldId": "YA-042",
+      "newId": "YA-039",
+      "sectionId": "section_pdp",
+      "section": "PDP (карточка товара)",
+      "newTitle": "PDP: контент, похожие товары, недоступный товар и гостевая корзина"
+    },
+    {
+      "oldId": "YA-044",
+      "newId": "YA-039",
+      "sectionId": "section_pdp",
+      "section": "PDP (карточка товара)",
+      "newTitle": "PDP: контент, похожие товары, недоступный товар и гостевая корзина"
+    },
+    {
+      "oldId": "YA-045",
+      "newId": "YA-039",
+      "sectionId": "section_pdp",
+      "section": "PDP (карточка товара)",
+      "newTitle": "PDP: контент, похожие товары, недоступный товар и гостевая корзина"
+    },
+    {
+      "oldId": "YA-041",
+      "newId": "YA-041",
+      "sectionId": "section_pdp",
+      "section": "PDP (карточка товара)",
+      "newTitle": "PDP: добавление в корзину авторизованным и цена"
+    },
+    {
+      "oldId": "YA-043",
+      "newId": "YA-041",
+      "sectionId": "section_pdp",
+      "section": "PDP (карточка товара)",
+      "newTitle": "PDP: добавление в корзину авторизованным и цена"
+    },
+    {
+      "oldId": "YA-046",
+      "newId": "YA-046",
+      "sectionId": "section_cart",
+      "section": "Корзина",
+      "newTitle": "Корзина: гостевое состояние, вход и попытка добавить товар"
+    },
+    {
+      "oldId": "YA-053",
+      "newId": "YA-046",
+      "sectionId": "section_cart",
+      "section": "Корзина",
+      "newTitle": "Корзина: гостевое состояние, вход и попытка добавить товар"
+    },
+    {
+      "oldId": "YA-055",
+      "newId": "YA-046",
+      "sectionId": "section_cart",
+      "section": "Корзина",
+      "newTitle": "Корзина: гостевое состояние, вход и попытка добавить товар"
+    },
+    {
+      "oldId": "YA-047",
+      "newId": "YA-047",
+      "sectionId": "section_cart",
+      "section": "Корзина",
+      "newTitle": "Корзина: добавление, удаление, количество, цена, бейдж и сохранение"
+    },
+    {
+      "oldId": "YA-048",
+      "newId": "YA-047",
+      "sectionId": "section_cart",
+      "section": "Корзина",
+      "newTitle": "Корзина: добавление, удаление, количество, цена, бейдж и сохранение"
+    },
+    {
+      "oldId": "YA-049",
+      "newId": "YA-047",
+      "sectionId": "section_cart",
+      "section": "Корзина",
+      "newTitle": "Корзина: добавление, удаление, количество, цена, бейдж и сохранение"
+    },
+    {
+      "oldId": "YA-050",
+      "newId": "YA-047",
+      "sectionId": "section_cart",
+      "section": "Корзина",
+      "newTitle": "Корзина: добавление, удаление, количество, цена, бейдж и сохранение"
+    },
+    {
+      "oldId": "YA-051",
+      "newId": "YA-047",
+      "sectionId": "section_cart",
+      "section": "Корзина",
+      "newTitle": "Корзина: добавление, удаление, количество, цена, бейдж и сохранение"
+    },
+    {
+      "oldId": "YA-052",
+      "newId": "YA-052",
+      "sectionId": "section_cart",
+      "section": "Корзина",
+      "newTitle": "Корзина: сохранение после разлогина и изоляция пользователей A/B"
+    },
+    {
+      "oldId": "YA-054",
+      "newId": "YA-052",
+      "sectionId": "section_cart",
+      "section": "Корзина",
+      "newTitle": "Корзина: сохранение после разлогина и изоляция пользователей A/B"
+    },
+    {
+      "oldId": "YA-056",
+      "newId": "YA-056",
+      "sectionId": "section_cart",
+      "section": "Корзина",
+      "newTitle": "Корзина: переходы, ссылки и оформление заказа"
+    },
+    {
+      "oldId": "YA-057",
+      "newId": "YA-057",
+      "sectionId": "section_profile",
+      "section": "Профиль",
+      "newTitle": "Профиль гостя"
+    },
+    {
+      "oldId": "YA-058",
+      "newId": "YA-058",
+      "sectionId": "section_profile",
+      "section": "Профиль",
+      "newTitle": "Профиль авторизованного пользователя: заказы, адреса, ссылки и выход"
+    },
+    {
+      "oldId": "YA-059",
+      "newId": "YA-058",
+      "sectionId": "section_profile",
+      "section": "Профиль",
+      "newTitle": "Профиль авторизованного пользователя: заказы, адреса, ссылки и выход"
+    },
+    {
+      "oldId": "YA-060",
+      "newId": "YA-058",
+      "sectionId": "section_profile",
+      "section": "Профиль",
+      "newTitle": "Профиль авторизованного пользователя: заказы, адреса, ссылки и выход"
+    },
+    {
+      "oldId": "YA-061",
+      "newId": "YA-058",
+      "sectionId": "section_profile",
+      "section": "Профиль",
+      "newTitle": "Профиль авторизованного пользователя: заказы, адреса, ссылки и выход"
+    },
+    {
+      "oldId": "YA-062",
+      "newId": "YA-062",
+      "sectionId": "section_auth",
+      "section": "Авторизация и VK ID",
+      "newTitle": "Вход по логину/паролю и сохранение сессии"
+    },
+    {
+      "oldId": "YA-071",
+      "newId": "YA-062",
+      "sectionId": "section_auth",
+      "section": "Авторизация и VK ID",
+      "newTitle": "Вход по логину/паролю и сохранение сессии"
+    },
+    {
+      "oldId": "YA-063",
+      "newId": "YA-063",
+      "sectionId": "section_auth",
+      "section": "Авторизация и VK ID",
+      "newTitle": "Вход: неверный пароль, неверный логин и валидация"
+    },
+    {
+      "oldId": "YA-064",
+      "newId": "YA-063",
+      "sectionId": "section_auth",
+      "section": "Авторизация и VK ID",
+      "newTitle": "Вход: неверный пароль, неверный логин и валидация"
+    },
+    {
+      "oldId": "YA-065",
+      "newId": "YA-063",
+      "sectionId": "section_auth",
+      "section": "Авторизация и VK ID",
+      "newTitle": "Вход: неверный пароль, неверный логин и валидация"
+    },
+    {
+      "oldId": "YA-066",
+      "newId": "YA-066",
+      "sectionId": "section_auth",
+      "section": "Авторизация и VK ID",
+      "newTitle": "Вход через VK ID с первой и повторной модалкой «подтвердите, что вы не робот»"
+    },
+    {
+      "oldId": "YA-067",
+      "newId": "YA-066",
+      "sectionId": "section_auth",
+      "section": "Авторизация и VK ID",
+      "newTitle": "Вход через VK ID с первой и повторной модалкой «подтвердите, что вы не робот»"
+    },
+    {
+      "oldId": "YA-068",
+      "newId": "YA-068",
+      "sectionId": "section_auth",
+      "section": "Авторизация и VK ID",
+      "newTitle": "Вход через VK ID: непройденные модалки капчи"
+    },
+    {
+      "oldId": "YA-069",
+      "newId": "YA-068",
+      "sectionId": "section_auth",
+      "section": "Авторизация и VK ID",
+      "newTitle": "Вход через VK ID: непройденные модалки капчи"
+    },
+    {
+      "oldId": "YA-070",
+      "newId": "YA-070",
+      "sectionId": "section_auth",
+      "section": "Авторизация и VK ID",
+      "newTitle": "Выход и повторный вход через VK ID: сохранение корзины"
+    },
+    {
+      "oldId": "YA-073",
+      "newId": "YA-070",
+      "sectionId": "section_auth",
+      "section": "Авторизация и VK ID",
+      "newTitle": "Выход и повторный вход через VK ID: сохранение корзины"
+    },
+    {
+      "oldId": "YA-072",
+      "newId": "YA-072",
+      "sectionId": "section_auth",
+      "section": "Авторизация и VK ID",
+      "newTitle": "Корзина пуста после VK-входа, если товары не добавлялись"
+    },
+    {
+      "oldId": "YA-074",
+      "newId": "YA-074",
+      "sectionId": "section_auth_modal",
+      "section": "Модалка авторизации",
+      "newTitle": "Модалка авторизации: вкладки, поля, запомнить, VK"
+    },
+    {
+      "oldId": "YA-075",
+      "newId": "YA-074",
+      "sectionId": "section_auth_modal",
+      "section": "Модалка авторизации",
+      "newTitle": "Модалка авторизации: вкладки, поля, запомнить, VK"
+    },
+    {
+      "oldId": "YA-076",
+      "newId": "YA-074",
+      "sectionId": "section_auth_modal",
+      "section": "Модалка авторизации",
+      "newTitle": "Модалка авторизации: вкладки, поля, запомнить, VK"
+    },
+    {
+      "oldId": "YA-077",
+      "newId": "YA-074",
+      "sectionId": "section_auth_modal",
+      "section": "Модалка авторизации",
+      "newTitle": "Модалка авторизации: вкладки, поля, запомнить, VK"
+    },
+    {
+      "oldId": "YA-078",
+      "newId": "YA-074",
+      "sectionId": "section_auth_modal",
+      "section": "Модалка авторизации",
+      "newTitle": "Модалка авторизации: вкладки, поля, запомнить, VK"
+    },
+    {
+      "oldId": "YA-079",
+      "newId": "YA-079",
+      "sectionId": "section_auth_modal",
+      "section": "Модалка авторизации",
+      "newTitle": "Модалка авторизации: отсутствие лишней VK-ссылки и закрытие"
+    },
+    {
+      "oldId": "YA-080",
+      "newId": "YA-079",
+      "sectionId": "section_auth_modal",
+      "section": "Модалка авторизации",
+      "newTitle": "Модалка авторизации: отсутствие лишней VK-ссылки и закрытие"
+    },
+    {
+      "oldId": "YA-081",
+      "newId": "YA-081",
+      "sectionId": "section_auth_modal",
+      "section": "Модалка авторизации",
+      "newTitle": "Модалка авторизации: возврат к действию после входа"
+    },
+    {
+      "oldId": "YA-082",
+      "newId": "YA-082",
+      "sectionId": "section_services_forms",
+      "section": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "newTitle": "Услуги: страница и гостевая запись через авторизацию"
+    },
+    {
+      "oldId": "YA-083",
+      "newId": "YA-082",
+      "sectionId": "section_services_forms",
+      "section": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "newTitle": "Услуги: страница и гостевая запись через авторизацию"
+    },
+    {
+      "oldId": "YA-085",
+      "newId": "YA-082",
+      "sectionId": "section_services_forms",
+      "section": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "newTitle": "Услуги: страница и гостевая запись через авторизацию"
+    },
+    {
+      "oldId": "YA-084",
+      "newId": "YA-084",
+      "sectionId": "section_services_forms",
+      "section": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "newTitle": "Запись на услугу: авторизованная форма, список, валидация и успех"
+    },
+    {
+      "oldId": "YA-086",
+      "newId": "YA-084",
+      "sectionId": "section_services_forms",
+      "section": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "newTitle": "Запись на услугу: авторизованная форма, список, валидация и успех"
+    },
+    {
+      "oldId": "YA-087",
+      "newId": "YA-084",
+      "sectionId": "section_services_forms",
+      "section": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "newTitle": "Запись на услугу: авторизованная форма, список, валидация и успех"
+    },
+    {
+      "oldId": "YA-088",
+      "newId": "YA-084",
+      "sectionId": "section_services_forms",
+      "section": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "newTitle": "Запись на услугу: авторизованная форма, список, валидация и успех"
+    },
+    {
+      "oldId": "YA-089",
+      "newId": "YA-089",
+      "sectionId": "section_services_forms",
+      "section": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "newTitle": "Связаться с нами: открытие из «О нас» и контактные данные"
+    },
+    {
+      "oldId": "YA-092",
+      "newId": "YA-089",
+      "sectionId": "section_services_forms",
+      "section": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "newTitle": "Связаться с нами: открытие из «О нас» и контактные данные"
+    },
+    {
+      "oldId": "YA-090",
+      "newId": "YA-090",
+      "sectionId": "section_services_forms",
+      "section": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "newTitle": "Связаться с нами: форма из футера, валидация и успех"
+    },
+    {
+      "oldId": "YA-091",
+      "newId": "YA-090",
+      "sectionId": "section_services_forms",
+      "section": "Услуги и формы («Записаться на услугу», «Связаться с нами»)",
+      "newTitle": "Связаться с нами: форма из футера, валидация и успех"
+    },
+    {
+      "oldId": "YA-093",
+      "newId": "YA-093",
+      "sectionId": "section_promo_sale",
+      "section": "Акции и Уценка",
+      "newTitle": "Акции, Уценка и Специальные предложения: страницы и кнопки"
+    },
+    {
+      "oldId": "YA-094",
+      "newId": "YA-093",
+      "sectionId": "section_promo_sale",
+      "section": "Акции и Уценка",
+      "newTitle": "Акции, Уценка и Специальные предложения: страницы и кнопки"
+    },
+    {
+      "oldId": "YA-095",
+      "newId": "YA-093",
+      "sectionId": "section_promo_sale",
+      "section": "Акции и Уценка",
+      "newTitle": "Акции, Уценка и Специальные предложения: страницы и кнопки"
+    },
+    {
+      "oldId": "YA-096",
+      "newId": "YA-093",
+      "sectionId": "section_promo_sale",
+      "section": "Акции и Уценка",
+      "newTitle": "Акции, Уценка и Специальные предложения: страницы и кнопки"
+    },
+    {
+      "oldId": "YA-097",
+      "newId": "YA-097",
+      "sectionId": "section_promo_sale",
+      "section": "Акции и Уценка",
+      "newTitle": "Подборка: фильтры, сортировка, пустое состояние и PDP"
+    },
+    {
+      "oldId": "YA-098",
+      "newId": "YA-097",
+      "sectionId": "section_promo_sale",
+      "section": "Акции и Уценка",
+      "newTitle": "Подборка: фильтры, сортировка, пустое состояние и PDP"
+    },
+    {
+      "oldId": "YA-099",
+      "newId": "YA-099",
+      "sectionId": "section_search",
+      "section": "Поиск",
+      "newTitle": "Поиск: поле, результаты, пустой результат и переход к товару"
+    },
+    {
+      "oldId": "YA-100",
+      "newId": "YA-099",
+      "sectionId": "section_search",
+      "section": "Поиск",
+      "newTitle": "Поиск: поле, результаты, пустой результат и переход к товару"
+    },
+    {
+      "oldId": "YA-101",
+      "newId": "YA-099",
+      "sectionId": "section_search",
+      "section": "Поиск",
+      "newTitle": "Поиск: поле, результаты, пустой результат и переход к товару"
+    },
+    {
+      "oldId": "YA-102",
+      "newId": "YA-099",
+      "sectionId": "section_search",
+      "section": "Поиск",
+      "newTitle": "Поиск: поле, результаты, пустой результат и переход к товару"
+    },
+    {
+      "oldId": "YA-103",
+      "newId": "YA-099",
+      "sectionId": "section_search",
+      "section": "Поиск",
+      "newTitle": "Поиск: поле, результаты, пустой результат и переход к товару"
+    },
+    {
+      "oldId": "YA-104",
+      "newId": "YA-104",
+      "sectionId": "section_responsive",
+      "section": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "newTitle": "Адаптивность: 1440, 1280 и 1024"
+    },
+    {
+      "oldId": "YA-105",
+      "newId": "YA-104",
+      "sectionId": "section_responsive",
+      "section": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "newTitle": "Адаптивность: 1440, 1280 и 1024"
+    },
+    {
+      "oldId": "YA-106",
+      "newId": "YA-104",
+      "sectionId": "section_responsive",
+      "section": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "newTitle": "Адаптивность: 1440, 1280 и 1024"
+    },
+    {
+      "oldId": "YA-107",
+      "newId": "YA-107",
+      "sectionId": "section_responsive",
+      "section": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "newTitle": "Адаптивность: 768 и 430"
+    },
+    {
+      "oldId": "YA-108",
+      "newId": "YA-107",
+      "sectionId": "section_responsive",
+      "section": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "newTitle": "Адаптивность: 768 и 430"
+    },
+    {
+      "oldId": "YA-109",
+      "newId": "YA-109",
+      "sectionId": "section_responsive",
+      "section": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "newTitle": "Адаптивность: 375, 320 и мобильные шторки"
+    },
+    {
+      "oldId": "YA-110",
+      "newId": "YA-109",
+      "sectionId": "section_responsive",
+      "section": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "newTitle": "Адаптивность: 375, 320 и мобильные шторки"
+    },
+    {
+      "oldId": "YA-111",
+      "newId": "YA-109",
+      "sectionId": "section_responsive",
+      "section": "Адаптивность (1440/1280/1024/768/430/375/320)",
+      "newTitle": "Адаптивность: 375, 320 и мобильные шторки"
+    },
+    {
+      "oldId": "YA-112",
+      "newId": "YA-112",
+      "sectionId": "section_network",
+      "section": "Сетевые запросы (get_cart/user без бесконечных циклов)",
+      "newTitle": "Сетевые запросы get_cart/user: циклы, обновление и статусы"
+    },
+    {
+      "oldId": "YA-113",
+      "newId": "YA-112",
+      "sectionId": "section_network",
+      "section": "Сетевые запросы (get_cart/user без бесконечных циклов)",
+      "newTitle": "Сетевые запросы get_cart/user: циклы, обновление и статусы"
+    },
+    {
+      "oldId": "YA-114",
+      "newId": "YA-112",
+      "sectionId": "section_network",
+      "section": "Сетевые запросы (get_cart/user без бесконечных циклов)",
+      "newTitle": "Сетевые запросы get_cart/user: циклы, обновление и статусы"
+    },
+    {
+      "oldId": "YA-115",
+      "newId": "YA-112",
+      "sectionId": "section_network",
+      "section": "Сетевые запросы (get_cart/user без бесконечных циклов)",
+      "newTitle": "Сетевые запросы get_cart/user: циклы, обновление и статусы"
+    },
+    {
+      "oldId": "YA-116",
+      "newId": "YA-116",
+      "sectionId": "section_network",
+      "section": "Сетевые запросы (get_cart/user без бесконечных циклов)",
+      "newTitle": "Сетевые запросы: Disable cache и idle"
+    },
+    {
+      "oldId": "YA-117",
+      "newId": "YA-116",
+      "sectionId": "section_network",
+      "section": "Сетевые запросы (get_cart/user без бесконечных циклов)",
+      "newTitle": "Сетевые запросы: Disable cache и idle"
+    },
+    {
+      "oldId": "YA-118",
+      "newId": "YA-118",
+      "sectionId": "section_card_alignment",
+      "section": "Выравнивание карточек товаров",
+      "newTitle": "Карточки: Главная/Новинки, Уценка/Акции, Каталог и Категории"
+    },
+    {
+      "oldId": "YA-119",
+      "newId": "YA-118",
+      "sectionId": "section_card_alignment",
+      "section": "Выравнивание карточек товаров",
+      "newTitle": "Карточки: Главная/Новинки, Уценка/Акции, Каталог и Категории"
+    },
+    {
+      "oldId": "YA-120",
+      "newId": "YA-118",
+      "sectionId": "section_card_alignment",
+      "section": "Выравнивание карточек товаров",
+      "newTitle": "Карточки: Главная/Новинки, Уценка/Акции, Каталог и Категории"
+    },
+    {
+      "oldId": "YA-121",
+      "newId": "YA-118",
+      "sectionId": "section_card_alignment",
+      "section": "Выравнивание карточек товаров",
+      "newTitle": "Карточки: Главная/Новинки, Уценка/Акции, Каталог и Категории"
+    },
+    {
+      "oldId": "YA-122",
+      "newId": "YA-122",
+      "sectionId": "section_card_alignment",
+      "section": "Выравнивание карточек товаров",
+      "newTitle": "Карточки: PDP/похожие, мобильные, отступы и радиусы"
+    },
+    {
+      "oldId": "YA-123",
+      "newId": "YA-122",
+      "sectionId": "section_card_alignment",
+      "section": "Выравнивание карточек товаров",
+      "newTitle": "Карточки: PDP/похожие, мобильные, отступы и радиусы"
+    },
+    {
+      "oldId": "YA-124",
+      "newId": "YA-122",
+      "sectionId": "section_card_alignment",
+      "section": "Выравнивание карточек товаров",
+      "newTitle": "Карточки: PDP/похожие, мобильные, отступы и радиусы"
+    },
+    {
+      "oldId": "YA-125",
+      "newId": "YA-125",
+      "sectionId": "section_guest",
+      "section": "Доступ без авторизации и ограничения для гостя",
+      "newTitle": "Гость: просмотр, корзина, оформление, профиль и услуги"
+    },
+    {
+      "oldId": "YA-126",
+      "newId": "YA-125",
+      "sectionId": "section_guest",
+      "section": "Доступ без авторизации и ограничения для гостя",
+      "newTitle": "Гость: просмотр, корзина, оформление, профиль и услуги"
+    },
+    {
+      "oldId": "YA-127",
+      "newId": "YA-125",
+      "sectionId": "section_guest",
+      "section": "Доступ без авторизации и ограничения для гостя",
+      "newTitle": "Гость: просмотр, корзина, оформление, профиль и услуги"
+    },
+    {
+      "oldId": "YA-128",
+      "newId": "YA-125",
+      "sectionId": "section_guest",
+      "section": "Доступ без авторизации и ограничения для гостя",
+      "newTitle": "Гость: просмотр, корзина, оформление, профиль и услуги"
+    },
+    {
+      "oldId": "YA-129",
+      "newId": "YA-125",
+      "sectionId": "section_guest",
+      "section": "Доступ без авторизации и ограничения для гостя",
+      "newTitle": "Гость: просмотр, корзина, оформление, профиль и услуги"
+    },
+    {
+      "oldId": "YA-130",
+      "newId": "YA-130",
+      "sectionId": "section_guest",
+      "section": "Доступ без авторизации и ограничения для гостя",
+      "newTitle": "Неуспешная авторизация: корзина не должна быть как у авторизованного"
+    }
+  ],
+  "newCases": [
+    {
+      "id": "YA-001",
+      "title": "Главная: загрузка, hero, категории и промо",
+      "sectionId": "section_home",
+      "legacyIds": [
+        "YA-002",
+        "YA-003",
+        "YA-004",
+        "YA-005"
+      ]
+    },
+    {
+      "id": "YA-006",
+      "title": "Главная: изображения и внутренние ссылки",
+      "sectionId": "section_home",
+      "legacyIds": []
+    },
+    {
+      "id": "YA-007",
+      "title": "Хедер: элементы, меню, город и поиск",
+      "sectionId": "section_header_footer",
+      "legacyIds": [
+        "YA-008",
+        "YA-009",
+        "YA-010"
+      ]
+    },
+    {
+      "id": "YA-011",
+      "title": "Хедер: профиль, корзина и мобильное меню",
+      "sectionId": "section_header_footer",
+      "legacyIds": [
+        "YA-012"
+      ]
+    },
+    {
+      "id": "YA-013",
+      "title": "Футер: колонки, ссылки, контакты и связь",
+      "sectionId": "section_header_footer",
+      "legacyIds": [
+        "YA-014"
+      ]
+    },
+    {
+      "id": "YA-015",
+      "title": "Меню: страницы «Новинки», «Акции», «Услуги»",
+      "sectionId": "section_menu",
+      "legacyIds": [
+        "YA-016",
+        "YA-017"
+      ]
+    },
+    {
+      "id": "YA-018",
+      "title": "Меню: страницы «Уценка» и «О нас»",
+      "sectionId": "section_menu",
+      "legacyIds": [
+        "YA-019"
+      ]
+    },
+    {
+      "id": "YA-020",
+      "title": "Меню: активные пункты, пустые состояния и обход ссылок",
+      "sectionId": "section_menu",
+      "legacyIds": [
+        "YA-021",
+        "YA-022"
+      ]
+    },
+    {
+      "id": "YA-023",
+      "title": "Категории: переходы из главной по четырём категориям",
+      "sectionId": "section_categories",
+      "legacyIds": [
+        "YA-024",
+        "YA-025",
+        "YA-026"
+      ]
+    },
+    {
+      "id": "YA-027",
+      "title": "Категория: структура, карточки и пустое состояние",
+      "sectionId": "section_categories",
+      "legacyIds": [
+        "YA-028"
+      ]
+    },
+    {
+      "id": "YA-029",
+      "title": "Каталог: открытие, сайдбар и категории",
+      "sectionId": "section_catalog",
+      "legacyIds": [
+        "YA-030",
+        "YA-031"
+      ]
+    },
+    {
+      "id": "YA-032",
+      "title": "Каталог: фильтры, сортировка и пустое состояние",
+      "sectionId": "section_catalog",
+      "legacyIds": [
+        "YA-033",
+        "YA-034",
+        "YA-038"
+      ]
+    },
+    {
+      "id": "YA-035",
+      "title": "Каталог: пагинация и карточка товара",
+      "sectionId": "section_catalog",
+      "legacyIds": [
+        "YA-036",
+        "YA-037"
+      ]
+    },
+    {
+      "id": "YA-039",
+      "title": "PDP: контент, похожие товары, недоступный товар и гостевая корзина",
+      "sectionId": "section_pdp",
+      "legacyIds": [
+        "YA-040",
+        "YA-042",
+        "YA-044",
+        "YA-045"
+      ]
+    },
+    {
+      "id": "YA-041",
+      "title": "PDP: добавление в корзину авторизованным и цена",
+      "sectionId": "section_pdp",
+      "legacyIds": [
+        "YA-043"
+      ]
+    },
+    {
+      "id": "YA-046",
+      "title": "Корзина: гостевое состояние, вход и попытка добавить товар",
+      "sectionId": "section_cart",
+      "legacyIds": [
+        "YA-053",
+        "YA-055"
+      ]
+    },
+    {
+      "id": "YA-047",
+      "title": "Корзина: добавление, удаление, количество, цена, бейдж и сохранение",
+      "sectionId": "section_cart",
+      "legacyIds": [
+        "YA-048",
+        "YA-049",
+        "YA-050",
+        "YA-051"
+      ]
+    },
+    {
+      "id": "YA-052",
+      "title": "Корзина: сохранение после разлогина и изоляция пользователей A/B",
+      "sectionId": "section_cart",
+      "legacyIds": [
+        "YA-054"
+      ]
+    },
+    {
+      "id": "YA-056",
+      "title": "Корзина: переходы, ссылки и оформление заказа",
+      "sectionId": "section_cart",
+      "legacyIds": []
+    },
+    {
+      "id": "YA-057",
+      "title": "Профиль гостя",
+      "sectionId": "section_profile",
+      "legacyIds": []
+    },
+    {
+      "id": "YA-058",
+      "title": "Профиль авторизованного пользователя: заказы, адреса, ссылки и выход",
+      "sectionId": "section_profile",
+      "legacyIds": [
+        "YA-059",
+        "YA-060",
+        "YA-061"
+      ]
+    },
+    {
+      "id": "YA-062",
+      "title": "Вход по логину/паролю и сохранение сессии",
+      "sectionId": "section_auth",
+      "legacyIds": [
+        "YA-071"
+      ]
+    },
+    {
+      "id": "YA-063",
+      "title": "Вход: неверный пароль, неверный логин и валидация",
+      "sectionId": "section_auth",
+      "legacyIds": [
+        "YA-064",
+        "YA-065"
+      ]
+    },
+    {
+      "id": "YA-066",
+      "title": "Вход через VK ID с первой и повторной модалкой «подтвердите, что вы не робот»",
+      "sectionId": "section_auth",
+      "legacyIds": [
+        "YA-067"
+      ]
+    },
+    {
+      "id": "YA-068",
+      "title": "Вход через VK ID: непройденные модалки капчи",
+      "sectionId": "section_auth",
+      "legacyIds": [
+        "YA-069"
+      ]
+    },
+    {
+      "id": "YA-070",
+      "title": "Выход и повторный вход через VK ID: сохранение корзины",
+      "sectionId": "section_auth",
+      "legacyIds": [
+        "YA-073"
+      ]
+    },
+    {
+      "id": "YA-072",
+      "title": "Корзина пуста после VK-входа, если товары не добавлялись",
+      "sectionId": "section_auth",
+      "legacyIds": []
+    },
+    {
+      "id": "YA-074",
+      "title": "Модалка авторизации: вкладки, поля, запомнить, VK",
+      "sectionId": "section_auth_modal",
+      "legacyIds": [
+        "YA-075",
+        "YA-076",
+        "YA-077",
+        "YA-078"
+      ]
+    },
+    {
+      "id": "YA-079",
+      "title": "Модалка авторизации: отсутствие лишней VK-ссылки и закрытие",
+      "sectionId": "section_auth_modal",
+      "legacyIds": [
+        "YA-080"
+      ]
+    },
+    {
+      "id": "YA-081",
+      "title": "Модалка авторизации: возврат к действию после входа",
+      "sectionId": "section_auth_modal",
+      "legacyIds": []
+    },
+    {
+      "id": "YA-082",
+      "title": "Услуги: страница и гостевая запись через авторизацию",
+      "sectionId": "section_services_forms",
+      "legacyIds": [
+        "YA-083",
+        "YA-085"
+      ]
+    },
+    {
+      "id": "YA-084",
+      "title": "Запись на услугу: авторизованная форма, список, валидация и успех",
+      "sectionId": "section_services_forms",
+      "legacyIds": [
+        "YA-086",
+        "YA-087",
+        "YA-088"
+      ]
+    },
+    {
+      "id": "YA-089",
+      "title": "Связаться с нами: открытие из «О нас» и контактные данные",
+      "sectionId": "section_services_forms",
+      "legacyIds": [
+        "YA-092"
+      ]
+    },
+    {
+      "id": "YA-090",
+      "title": "Связаться с нами: форма из футера, валидация и успех",
+      "sectionId": "section_services_forms",
+      "legacyIds": [
+        "YA-091"
+      ]
+    },
+    {
+      "id": "YA-093",
+      "title": "Акции, Уценка и Специальные предложения: страницы и кнопки",
+      "sectionId": "section_promo_sale",
+      "legacyIds": [
+        "YA-094",
+        "YA-095",
+        "YA-096"
+      ]
+    },
+    {
+      "id": "YA-097",
+      "title": "Подборка: фильтры, сортировка, пустое состояние и PDP",
+      "sectionId": "section_promo_sale",
+      "legacyIds": [
+        "YA-098"
+      ]
+    },
+    {
+      "id": "YA-099",
+      "title": "Поиск: поле, результаты, пустой результат и переход к товару",
+      "sectionId": "section_search",
+      "legacyIds": [
+        "YA-100",
+        "YA-101",
+        "YA-102",
+        "YA-103"
+      ]
+    },
+    {
+      "id": "YA-104",
+      "title": "Адаптивность: 1440, 1280 и 1024",
+      "sectionId": "section_responsive",
+      "legacyIds": [
+        "YA-105",
+        "YA-106"
+      ]
+    },
+    {
+      "id": "YA-107",
+      "title": "Адаптивность: 768 и 430",
+      "sectionId": "section_responsive",
+      "legacyIds": [
+        "YA-108"
+      ]
+    },
+    {
+      "id": "YA-109",
+      "title": "Адаптивность: 375, 320 и мобильные шторки",
+      "sectionId": "section_responsive",
+      "legacyIds": [
+        "YA-110",
+        "YA-111"
+      ]
+    },
+    {
+      "id": "YA-112",
+      "title": "Сетевые запросы get_cart/user: циклы, обновление и статусы",
+      "sectionId": "section_network",
+      "legacyIds": [
+        "YA-113",
+        "YA-114",
+        "YA-115"
+      ]
+    },
+    {
+      "id": "YA-116",
+      "title": "Сетевые запросы: Disable cache и idle",
+      "sectionId": "section_network",
+      "legacyIds": [
+        "YA-117"
+      ]
+    },
+    {
+      "id": "YA-118",
+      "title": "Карточки: Главная/Новинки, Уценка/Акции, Каталог и Категории",
+      "sectionId": "section_card_alignment",
+      "legacyIds": [
+        "YA-119",
+        "YA-120",
+        "YA-121"
+      ]
+    },
+    {
+      "id": "YA-122",
+      "title": "Карточки: PDP/похожие, мобильные, отступы и радиусы",
+      "sectionId": "section_card_alignment",
+      "legacyIds": [
+        "YA-123",
+        "YA-124"
+      ]
+    },
+    {
+      "id": "YA-125",
+      "title": "Гость: просмотр, корзина, оформление, профиль и услуги",
+      "sectionId": "section_guest",
+      "legacyIds": [
+        "YA-126",
+        "YA-127",
+        "YA-128",
+        "YA-129"
+      ]
+    },
+    {
+      "id": "YA-130",
+      "title": "Неуспешная авторизация: корзина не должна быть как у авторизованного",
+      "sectionId": "section_guest",
+      "legacyIds": []
+    }
+  ],
+  "unmapped": []
+}
